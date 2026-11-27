@@ -55,7 +55,7 @@
           "id": "CELL-CORE-SUB-06",
           "title": "R05 來源與介面階段驗收",
           "status": "已完成",
-          "completion_scope": "限定範圍審核"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-CORE-SUB-07",
@@ -114,13 +114,13 @@
           "id": "CELL-LANGUAGE-SUB-06",
           "title": "十階段能力基準清冊",
           "status": "已完成",
-          "completion_scope": "基準紀錄已建立"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-LANGUAGE-SUB-07",
           "title": "語言工程基線恢復",
           "status": "已完成",
-          "completion_scope": "既有工程還原驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-LANGUAGE-SUB-08",
@@ -173,13 +173,13 @@
           "id": "CELL-EN-SUB-05",
           "title": "原生初始模型封存",
           "status": "已完成",
-          "completion_scope": "既有基線"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-EN-SUB-06",
           "title": "原生增量階段發行",
           "status": "已完成",
-          "completion_scope": "既有已驗收增量發行"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-EN-SUB-07",
@@ -238,13 +238,13 @@
           "id": "CELL-NERVE-SUB-05",
           "title": "受控結構與生命週期測試",
           "status": "已完成",
-          "completion_scope": "既有局部工程驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-NERVE-SUB-06",
           "title": "主要研究假說反證紀錄",
           "status": "已完成",
-          "completion_scope": "已完成負結果評估；非假說成立"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-NERVE-SUB-07",
@@ -291,7 +291,7 @@
           "id": "CELL-M-SUB-05",
           "title": "第一階段固定範圍驗收",
           "status": "已完成",
-          "completion_scope": "已完成既有範圍的驗收與例外分類；非全數通過"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-M-SUB-06",
@@ -350,13 +350,13 @@
           "id": "RRG-SUB-05",
           "title": "既有結構來源整合",
           "status": "已完成",
-          "completion_scope": "既有來源合併紀錄"
+          "completion_scope": "局部階段"
         },
         {
           "id": "RRG-SUB-06",
           "title": "資料搬移一致性驗收",
           "status": "已完成",
-          "completion_scope": "限定範圍資料同一性"
+          "completion_scope": "局部階段"
         },
         {
           "id": "RRG-SUB-07",
@@ -409,19 +409,19 @@
           "id": "CELO-SUB-05",
           "title": "文字工作台持久化驗收",
           "status": "已完成",
-          "completion_scope": "R07 局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELO-SUB-06",
           "title": "原始編譯器端到端執行",
           "status": "已完成",
-          "completion_scope": "原生編譯器獨立 CI"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELO-SUB-07",
           "title": "工具橋接路由驗收",
           "status": "已完成",
-          "completion_scope": "R09 局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELO-SUB-08",
@@ -468,13 +468,13 @@
           "id": "RL-SUB-05",
           "title": "既有原生編譯執行基線",
           "status": "已完成",
-          "completion_scope": "歷史限定範圍驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "RL-SUB-06",
           "title": "開發工具鏈基礎驗收",
           "status": "已完成",
-          "completion_scope": "歷史工具鏈局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "RL-SUB-07",
@@ -498,7 +498,7 @@
           "id": "RL-SUB-10",
           "title": "原生受限執行鏈驗收",
           "status": "已完成",
-          "completion_scope": "既有局部原生驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "RL-SUB-11",
@@ -551,13 +551,13 @@
           "id": "RL-GAME-STUDIO-V1-SUB-05",
           "title": "Windows 發行版 125 項回歸驗收",
           "status": "已完成",
-          "completion_scope": "V1.0 Windows release"
+          "completion_scope": "局部階段"
         },
         {
           "id": "RL-GAME-STUDIO-V1-SUB-06",
           "title": "封裝還原與版本封存",
           "status": "已完成",
-          "completion_scope": "V1.0 Windows release"
+          "completion_scope": "局部階段"
         }
       ]
     },
@@ -598,13 +598,13 @@
           "id": "RL-GAME-STUDIO-SUB-06",
           "title": "B3J Windows 完整 CI 驗收",
           "status": "已完成",
-          "completion_scope": "B3J 205 項已註冊測試"
+          "completion_scope": "局部階段"
         },
         {
           "id": "RL-GAME-STUDIO-SUB-07",
           "title": "B3J Windows 封裝與還原",
           "status": "已完成",
-          "completion_scope": "B3J CI package restore"
+          "completion_scope": "局部階段"
         },
         {
           "id": "RL-GAME-STUDIO-SUB-08",
@@ -651,19 +651,19 @@
           "id": "ENDLESS-SUB-06",
           "title": "專案存取與狀態管理基線",
           "status": "已完成",
-          "completion_scope": "既有受限平台驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "ENDLESS-SUB-07",
           "title": "戰鬥資料交換與回存基線",
           "status": "已完成",
-          "completion_scope": "既有局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "ENDLESS-SUB-08",
           "title": "市集與經濟原型驗收",
           "status": "已完成",
-          "completion_scope": "既有局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "ENDLESS-SUB-09",
@@ -687,19 +687,19 @@
           "id": "ENDLESS-SUB-12",
           "title": "遊戲原型局部驗收",
           "status": "已完成",
-          "completion_scope": "既有局部 Linux 測試"
+          "completion_scope": "局部階段"
         },
         {
           "id": "ENDLESS-SUB-13",
           "title": "互動市集與角色行為原型",
           "status": "已完成",
-          "completion_scope": "既有瀏覽器測試"
+          "completion_scope": "局部階段"
         },
         {
           "id": "ENDLESS-SUB-14",
           "title": "原生經濟與交易原型",
           "status": "已完成",
-          "completion_scope": "既有局部測試"
+          "completion_scope": "局部階段"
         },
         {
           "id": "ENDLESS-SUB-15",
@@ -746,13 +746,13 @@
           "id": "CELL-DEFENDER-SUB-05",
           "title": "Android 應用程式建置驗收",
           "status": "已完成",
-          "completion_scope": "既有 Android CI 範圍"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-DEFENDER-SUB-06",
           "title": "遊戲流程自動化驗收",
           "status": "已完成",
-          "completion_scope": "既有腳本測試範圍"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-DEFENDER-SUB-07",
@@ -776,13 +776,13 @@
           "id": "CELL-DEFENDER-SUB-10",
           "title": "Android 測試版建置驗收",
           "status": "已完成",
-          "completion_scope": "既有 Gradle CI 範圍"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-DEFENDER-SUB-11",
           "title": "遊戲流程自動化測試",
           "status": "已完成",
-          "completion_scope": "既有腳本測試範圍"
+          "completion_scope": "局部階段"
         },
         {
           "id": "CELL-DEFENDER-SUB-12",
@@ -835,13 +835,13 @@
           "id": "TAIWAN-KEYIN-SUB-05",
           "title": "Android 正式版建置與簽署",
           "status": "已完成",
-          "completion_scope": "既有正式版驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "TAIWAN-KEYIN-SUB-06",
           "title": "離線詞庫與候選測試",
           "status": "已完成",
-          "completion_scope": "既有受限自動化測試"
+          "completion_scope": "局部階段"
         },
         {
           "id": "TAIWAN-KEYIN-SUB-07",
@@ -953,25 +953,25 @@
           "id": "SPECIAL-DICTIONARY-SUB-05",
           "title": "SQLite 詞條索引驗收",
           "status": "已完成",
-          "completion_scope": "R53 局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SPECIAL-DICTIONARY-SUB-06",
           "title": "唯讀詞典工具接入",
           "status": "已完成",
-          "completion_scope": "R54 局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SPECIAL-DICTIONARY-SUB-07",
           "title": "HostEngine 工具路由驗收",
           "status": "已完成",
-          "completion_scope": "R55 局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SPECIAL-DICTIONARY-SUB-08",
           "title": "跨進程回執與復原驗收",
           "status": "已完成",
-          "completion_scope": "R56 局部驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SPECIAL-DICTIONARY-SUB-09",
@@ -1018,7 +1018,7 @@
           "id": "OPS-CORPUS-SUB-05",
           "title": "本地候選語料與雜湊稽核",
           "status": "已完成",
-          "completion_scope": "既有本地候選批次"
+          "completion_scope": "局部階段"
         },
         {
           "id": "OPS-CORPUS-SUB-06",
@@ -1077,13 +1077,13 @@
           "id": "DR-CELL-SUB-06",
           "title": "真實來源小批次導入驗收",
           "status": "已完成",
-          "completion_scope": "三筆來源導入與快照驗證"
+          "completion_scope": "局部階段"
         },
         {
           "id": "DR-CELL-SUB-07",
           "title": "資料契約與 Schema 驗證",
           "status": "已完成",
-          "completion_scope": "v0.2 與 legacy CI"
+          "completion_scope": "局部階段"
         },
         {
           "id": "DR-CELL-SUB-08",
@@ -1130,13 +1130,13 @@
           "id": "SOP-SEARCH-SUB-05",
           "title": "搜尋方法族譜與來源分級",
           "status": "已完成",
-          "completion_scope": "既有來源稽核"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SOP-SEARCH-SUB-06",
           "title": "受控最短路徑正確性測試",
           "status": "已完成",
-          "completion_scope": "既有局部測試"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SOP-SEARCH-SUB-07",
@@ -1183,19 +1183,19 @@
           "id": "SRV-QUANTUM-SUB-05",
           "title": "受控原生模擬執行",
           "status": "已完成",
-          "completion_scope": "既有局部原生驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SRV-QUANTUM-SUB-06",
           "title": "跨架構狀態移轉測試",
           "status": "已完成",
-          "completion_scope": "既有受限平台驗收"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SRV-QUANTUM-SUB-07",
           "title": "封閉態族量子表示研究",
           "status": "已完成",
-          "completion_scope": "限定數學模型與研究範圍"
+          "completion_scope": "局部階段"
         },
         {
           "id": "SRV-QUANTUM-SUB-08",
@@ -1248,13 +1248,13 @@
           "id": "DECISION-SEARCH-SUB-05",
           "title": "受控決策與歷史資料一致性測試",
           "status": "已完成",
-          "completion_scope": "既有有限測試"
+          "completion_scope": "局部階段"
         },
         {
           "id": "DECISION-SEARCH-SUB-06",
           "title": "多方法動態迷宮比較紀錄",
           "status": "已完成",
-          "completion_scope": "既有歷史受控比較"
+          "completion_scope": "局部階段"
         },
         {
           "id": "DECISION-SEARCH-SUB-07",
@@ -1376,13 +1376,13 @@
           "id": "NAVIER-STOKES-SUB-01",
           "title": "有限尺度表示與導數重建閉合",
           "status": "已完成",
-          "completion_scope": "有限經典時間區間的表示閉合（已驗收）"
+          "completion_scope": "局部階段"
         },
         {
           "id": "NAVIER-STOKES-SUB-05",
           "title": "原方程重建與輔助變量消元",
           "status": "已完成",
-          "completion_scope": "有限經典區間的計算閉合"
+          "completion_scope": "局部階段"
         },
         {
           "id": "NAVIER-STOKES-SUB-02",
